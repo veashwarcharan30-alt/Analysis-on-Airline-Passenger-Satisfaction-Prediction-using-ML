@@ -65,6 +65,4 @@ This project applies machine learning to predict whether a passenger is **satisf
 - **XGBoost outperformed all other models** with ~97% accuracy.  
 - It is the most effective model for predicting airline passenger satisfaction.  
 
----
 
-## 📂 Repository Structure  
